@@ -1,145 +1,48 @@
-# Direct
 DOMAIN,images-cn.ssl-images-amazon.com,DIRECT
 
-# Google
-DOMAIN-SUFFIX,app-measurement.com,DIRECT
-DOMAIN-SUFFIX,recaptcha.net,DIRECT
+# 机场
+DOMAIN-SUFFIX,dash.pqjc.site,GFW
+DOMAIN-SUFFIX,liangxin.xyz,GFW
+DOMAIN-SUFFIX,xn--9kqz23b19z.com,GFW
+DOMAIN-SUFFIX,gov.tw,台湾节点
+DOMAIN-SUFFIX,rich01.com,台湾节点
 
-DOMAIN-SUFFIX,466453.com,Google
-DOMAIN-SUFFIX,admob.com,Google
-DOMAIN-SUFFIX,adsense.com,Google
-DOMAIN-SUFFIX,adwords.com,Google
-DOMAIN-SUFFIX,android.com,Google
-DOMAIN-SUFFIX,appspot.com,Google
-DOMAIN-SUFFIX,blogger.com,Google
-DOMAIN-SUFFIX,chrome.com,Google
-DOMAIN-SUFFIX,chromebook.com,Google
-DOMAIN-SUFFIX,chromium.org,Google
-DOMAIN-SUFFIX,cobrasearch.com,Google
-DOMAIN-SUFFIX,codespot.com,Google
-DOMAIN-SUFFIX,doubleclick.com,Google
-DOMAIN-SUFFIX,doubleclick.net,Google
-DOMAIN-SUFFIX,feedburner.com,Google
-DOMAIN-SUFFIX,ggpht.com,Google
-DOMAIN-SUFFIX,gmail.com,Google
-DOMAIN-SUFFIX,gmodules.com,Google
-DOMAIN-SUFFIX,gstatic.com,Google
-DOMAIN-SUFFIX,keyhole.com,Google
-DOMAIN-SUFFIX,like.com,Google
-DOMAIN-SUFFIX,localhost.com,Google
-DOMAIN-SUFFIX,madewithcode.com,Google
-DOMAIN-SUFFIX,pagespeedmobilizer.com,Google
-DOMAIN-SUFFIX,panoramio.com,Google
-DOMAIN-SUFFIX,picasa.com,Google
-DOMAIN-SUFFIX,sketchup.com,Google
-DOMAIN-SUFFIX,urchin.com,Google
-DOMAIN-SUFFIX,waze.com,Google
-DOMAIN-SUFFIX,whatbrowser.org,Google
-DOMAIN-SUFFIX,youtu.be,Google
-DOMAIN-SUFFIX,yt.be,Google
-DOMAIN-SUFFIX,ytimg.com,Google
+# HK证券银行
+//DOMAIN-SUFFIX,futuhk.com,HKPROXY
+DOMAIN-SUFFIX,evus.gov,HKPROXY
+DOMAIN-SUFFIX,hashkey.com,HKPROXY
+DOMAIN-SUFFIX,hashkey.io,HKPROXY
+DOMAIN-KEYWORD,hashkey,HKPROXY
+DOMAIN-SUFFIX,interactivebrokers.com.hk,HKPROXY
+DOMAIN-SUFFIX,osl.com,HKPROXY
+DOMAIN-SUFFIX,webull.hk,HKPROXY
+DOMAIN-SUFFIX,zhangle.com,HKPROXY
+DOMAIN-SUFFIX,primecredit.com,HKPROXY
+DOMAIN-SUFFIX,wewacard.com,HKPROXY
+DOMAIN-SUFFIX,wise.com,HKPROXY
 
-DOMAIN-SUFFIX,g.cn,GFW
-DOMAIN-SUFFIX,g.co,GFW
-DOMAIN-SUFFIX,g.page,GFW
-DOMAIN-SUFFIX,goo.gl,Google
-DOMAIN-SUFFIX,goo.gle,Google
-
-DOMAIN-SUFFIX,cloud.goog,Google
-DOMAIN-SUFFIX,domain.goog,Google
-DOMAIN-SUFFIX,nic.goog,Google
-DOMAIN-SUFFIX,pki.goog,Google
-DOMAIN-SUFFIX,search.goog,Google
-DOMAIN-SUFFIX,ssl.goog,Google
-DOMAIN-SUFFIX,translate.goog,Google
-DOMAIN-SUFFIX,telephony.goog,Google
-DOMAIN-SUFFIX,usercontent.goog,Google
-
-DOMAIN-KEYWORD,blogspot,Google
-DOMAIN-KEYWORD,google,Google
-DOMAIN-KEYWORD,youtube,Google
-
-# Microsoft
-# https://docs.microsoft.com/en-us/office365/enterprise/urls-and-ip-address-ranges
-
-DOMAIN-SUFFIX,1drv.com,Microsoft
-DOMAIN-SUFFIX,aadrm.com,Microsoft
-DOMAIN-SUFFIX,acompli.com,Microsoft
-DOMAIN-SUFFIX,acompli.net,Microsoft
-DOMAIN-SUFFIX,aka.ms,Microsoft
-DOMAIN-SUFFIX,appcenter.ms,Microsoft
-DOMAIN-SUFFIX,aspnetcdn.com,Microsoft
-DOMAIN-SUFFIX,assets-yammer.com,Microsoft
-DOMAIN-SUFFIX,azure.com,Microsoft
-DOMAIN-SUFFIX,azure.net,Microsoft
-DOMAIN-SUFFIX,azureedge.net,Microsoft
-DOMAIN-SUFFIX,azurerms.com,Microsoft
-DOMAIN-SUFFIX,bing.com,Microsoft
-DOMAIN-SUFFIX,bing.net,Microsoft
-DOMAIN-SUFFIX,bingapis.com,Microsoft
-DOMAIN-SUFFIX,cloudapp.net,Microsoft
-DOMAIN-SUFFIX,cloudappsecurity.com,Microsoft
-DOMAIN-SUFFIX,gfx.ms,Microsoft
-DOMAIN-SUFFIX,hotmail.com,Microsoft
-DOMAIN-SUFFIX,kollective.app,Microsoft
-DOMAIN-SUFFIX,live.com,Microsoft
-DOMAIN-SUFFIX,live.net,Microsoft
-DOMAIN-SUFFIX,lync.com,Microsoft
-DOMAIN-SUFFIX,msappproxy.net,Microsoft
-DOMAIN-SUFFIX,msauth.net,Microsoft
-DOMAIN-SUFFIX,msauthimages.net,Microsoft
-DOMAIN-SUFFIX,msecnd.net,Microsoft
-DOMAIN-SUFFIX,msedge.net,Microsoft
-DOMAIN-SUFFIX,msft.net,Microsoft
-DOMAIN-SUFFIX,msftauth.net,Microsoft
-DOMAIN-SUFFIX,msftauthimages.net,Microsoft
-DOMAIN-SUFFIX,msftidentity.com,Microsoft
-DOMAIN-SUFFIX,msidentity.com,Microsoft
-DOMAIN-SUFFIX,msn.com,Microsoft
-DOMAIN-SUFFIX,msocdn.com,Microsoft
-DOMAIN-SUFFIX,msocsp.com,Microsoft
-DOMAIN-SUFFIX,mstea.ms,Microsoft
-DOMAIN-SUFFIX,o365weve.com,Microsoft
-DOMAIN-SUFFIX,oaspapps.com,Microsoft
-DOMAIN-SUFFIX,office.com,Microsoft
-DOMAIN-SUFFIX,office.net,Microsoft
-DOMAIN-SUFFIX,office365.com,Microsoft
-DOMAIN-SUFFIX,officeppe.net,Microsoft
-DOMAIN-SUFFIX,omniroot.com,Microsoft
-DOMAIN-SUFFIX,onedrive.com,Microsoft
-DOMAIN-SUFFIX,onenote.com,Microsoft
-DOMAIN-SUFFIX,onenote.net,Microsoft
-DOMAIN-SUFFIX,onestore.ms,Microsoft
-DOMAIN-SUFFIX,outlook.com,Microsoft
-DOMAIN-SUFFIX,outlookmobile.com,Microsoft
-DOMAIN-SUFFIX,phonefactor.net,Microsoft
-DOMAIN-SUFFIX,public-trust.com,Microsoft
-DOMAIN-SUFFIX,sfbassets.com,Microsoft
-DOMAIN-SUFFIX,sfx.ms,Microsoft
-DOMAIN-SUFFIX,sharepoint.com,Microsoft
-DOMAIN-SUFFIX,sharepointonline.com,Microsoft
-DOMAIN-SUFFIX,skype.com,Microsoft
-DOMAIN-SUFFIX,skypeassets.com,Microsoft
-DOMAIN-SUFFIX,skypeforbusiness.com,Microsoft
-DOMAIN-SUFFIX,staffhub.ms,Microsoft
-DOMAIN-SUFFIX,svc.ms,Microsoft
-DOMAIN-SUFFIX,sway-cdn.com,Microsoft
-DOMAIN-SUFFIX,sway-extensions.com,Microsoft
-DOMAIN-SUFFIX,sway.com,Microsoft
-DOMAIN-SUFFIX,trafficmanager.net,Microsoft
-DOMAIN-SUFFIX,uservoice.com,Microsoft
-DOMAIN-SUFFIX,virtualearth.net,Microsoft
-DOMAIN-SUFFIX,visualstudio.com,Microsoft
-DOMAIN-SUFFIX,windows-ppe.net,Microsoft
-DOMAIN-SUFFIX,windows.com,Microsoft
-DOMAIN-SUFFIX,windows.net,Microsoft
-DOMAIN-SUFFIX,windowsazure.com,Microsoft
-DOMAIN-SUFFIX,windowsupdate.com,Microsoft
-DOMAIN-SUFFIX,wunderlist.com,Microsoft
-DOMAIN-SUFFIX,yammer.com,Microsoft
-DOMAIN-SUFFIX,yammerusercontent.com,Microsoft
-
-DOMAIN-KEYWORD,microsoft,Microsoft
+# HK
+DOMAIN-SUFFIX,0xv9.com,HKPROXY
+DOMAIN-SUFFIX,28hse.com,HKPROXY
+DOMAIN-SUFFIX,baby-kingdom.com,HKPROXY
+DOMAIN-SUFFIX,datasimstore.com,HKPROXY
+DOMAIN-SUFFIX,edigest.hk,HKPROXY
+DOMAIN-SUFFIX,eprice.com.hk,HKPROXY
+DOMAIN-SUFFIX,flyformiles.hk,HKPROXY
+DOMAIN-SUFFIX,globalsim.hk,HKPROXY
+DOMAIN-SUFFIX,hkicpa.org.hk,HKPROXY
+DOMAIN-SUFFIX,hknotebook-home.moss.com.hk,HKPROXY
+DOMAIN-SUFFIX,hongkongcard.com,HKPROXY
+DOMAIN-SUFFIX,hongkongwatch.org,HKPROXY
+DOMAIN-SUFFIX,immd.gov.hk,HKPROXY
+DOMAIN-SUFFIX,lih.kg,HKPROXY
+DOMAIN-SUFFIX,midland.com.hk,HKPROXY
+DOMAIN-SUFFIX,myguide.hk,HKPROXY
+DOMAIN-SUFFIX,simworld.net,HKPROXY
+DOMAIN-SUFFIX,techritual.com,HKPROXY
+DOMAIN-SUFFIX,thinkhk.com,HKPROXY
+DOMAIN-SUFFIX,ulifestyle.com.hk,HKPROXY
+DOMAIN-SUFFIX,unwire.hk,HKPROXY
 
 # Apple
 # > iOS and macOS Proxy
@@ -150,35 +53,256 @@ DOMAIN-SUFFIX,smoot.apple.com,GFW
 DOMAIN-SUFFIX,safebrowsing.apple,GFW
 
 # > iCloud
-DOMAIN-SUFFIX,icloud.com,AppleiCloud
-DOMAIN-SUFFIX,icloud-content.com,AppleiCloud
+DOMAIN-SUFFIX,icloud.com,APPLEICLOUD
+DOMAIN-SUFFIX,icloud-content.com,APPLEICLOUD
 
-DOMAIN-SUFFIX,aaplimg.com,Apple
-DOMAIN-SUFFIX,akadns.net,Apple
-DOMAIN-SUFFIX,akamaiedge.net,Apple
-DOMAIN-SUFFIX,apple.cn,Apple
-DOMAIN-SUFFIX,apple.co,Apple
-DOMAIN-SUFFIX,apple.com,Apple
-DOMAIN-SUFFIX,apple.com.cn,Apple
-DOMAIN-SUFFIX,apple-cloudkit.com,Apple
-DOMAIN-SUFFIX,apple-mapkit.com,Apple
-DOMAIN-SUFFIX,appsto.re,Apple
-DOMAIN-SUFFIX,appstore.com,Apple
-DOMAIN-SUFFIX,cdn20.com,Apple
-DOMAIN-SUFFIX,cdn-apple.com,Apple
-DOMAIN-SUFFIX,crashlytics.com,Apple
-DOMAIN-SUFFIX,edgekey.net,Apple
-DOMAIN-SUFFIX,itunes.com,Apple
-DOMAIN-SUFFIX,me.com,Apple
-DOMAIN-SUFFIX,mwcloudcdn.com,Apple
-DOMAIN-SUFFIX,mwcname.com,Apple
-DOMAIN-SUFFIX,mzstatic.com,Apple
+# > Apple通用域名
+DOMAIN-SUFFIX,aaplimg.com,APPLE
+DOMAIN-SUFFIX,akadns.net,APPLE
+DOMAIN-SUFFIX,akamaiedge.net,APPLE
+DOMAIN-SUFFIX,apple.cn,APPLE
+DOMAIN-SUFFIX,apple.co,APPLE
+DOMAIN-SUFFIX,apple.com,APPLE
+DOMAIN-SUFFIX,apple.com.cn,APPLE
+DOMAIN-SUFFIX,apple-cloudkit.com,APPLE
+DOMAIN-SUFFIX,apple-mapkit.com,APPLE
+DOMAIN-SUFFIX,appsto.re,APPLE
+DOMAIN-SUFFIX,appstore.com,APPLE
+DOMAIN-SUFFIX,cdn20.com,APPLE
+DOMAIN-SUFFIX,cdn-apple.com,APPLE
+DOMAIN-SUFFIX,crashlytics.com,APPLE
+DOMAIN-SUFFIX,edgekey.net,APPLE
+DOMAIN-SUFFIX,itunes.com,APPLE
+DOMAIN-SUFFIX,me.com,APPLE
+DOMAIN-SUFFIX,mwcloudcdn.com,APPLE
+DOMAIN-SUFFIX,mwcname.com,APPLE
+DOMAIN-SUFFIX,mzstatic.com,APPLE
+
+
+# AI
+
+# > claude
+DOMAIN-SUFFIX,anthropic.com,AI
+DOMAIN-SUFFIX,claude.ai,AI
+DOMAIN-SUFFIX,claude.com,AI
+DOMAIN-SUFFIX,claudeusercontent.com,AI
+# > OpenAI / ChatGPT / Codex：当前官方网络清单覆盖
+DOMAIN-SUFFIX,openai.com,AI
+DOMAIN-SUFFIX,chatgpt.com,AI
+DOMAIN-SUFFIX,oaistatic.com,AI
+DOMAIN-SUFFIX,oaiusercontent.com,AI
+DOMAIN-SUFFIX,oaistatsig.com,AI
+DOMAIN,cdn.openaimerge.com,AI
+# v2fly 社区补充：短域名、关联域名与当前观察到的 CDN
+DOMAIN-SUFFIX,clau.de,AI
+DOMAIN-SUFFIX,claudemcpclient.com,AI
+DOMAIN-SUFFIX,claudemcpcontent.com,AI
+DOMAIN,servd-anthropic-website.b-cdn.net,AI
+DOMAIN-SUFFIX,chat.com,AI
+DOMAIN-SUFFIX,crixet.com,AI
+DOMAIN-SUFFIX,chatgpt.site,AI
+DOMAIN,openai.com.cdn.cloudflare.net,AI
+DOMAIN,openaiapi-site.azureedge.net,AI
+DOMAIN,openaiassets.blob.core.windows.net,AI
+DOMAIN,openaicom.imgix.net,AI
+DOMAIN,openaicomproductionae4b.blob.core.windows.net,AI
+DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net,AI
+DOMAIN,production-openaicom-storage.azureedge.net,AI
+
+# > OpenAI 登录流程需要时再加
+DOMAIN,cdn.workos.com,AI
+DOMAIN,forwarder.workos.com,AI
+DOMAIN,setup.workos.com,AI
+DOMAIN,images.workoscdn.com,AI
+DOMAIN,workos.imgix.net,AI
+DOMAIN,challenges.cloudflare.com,AI
+# > v2fly 社区记录的 ChatGPT 高级语音信令域名，使用语音功能时按需添加
+DOMAIN-SUFFIX,chatgpt.livekit.cloud,AI
+DOMAIN-SUFFIX,host.livekit.cloud,AI
+DOMAIN-SUFFIX,turn.livekit.cloud,AI
+
+# Google
+DOMAIN-SUFFIX,app-measurement.com,DIRECT
+DOMAIN-SUFFIX,recaptcha.net,DIRECT
+DOMAIN-SUFFIX,466453.com,GOOGLE
+DOMAIN-SUFFIX,admob.com,GOOGLE
+DOMAIN-SUFFIX,adsense.com,GOOGLE
+DOMAIN-SUFFIX,adwords.com,GOOGLE
+DOMAIN-SUFFIX,android.com,GOOGLE
+DOMAIN-SUFFIX,appspot.com,GOOGLE
+DOMAIN-SUFFIX,blogger.com,GOOGLE
+DOMAIN-SUFFIX,chrome.com,GOOGLE
+DOMAIN-SUFFIX,chromebook.com,GOOGLE
+DOMAIN-SUFFIX,chromium.org,GOOGLE
+DOMAIN-SUFFIX,cobrasearch.com,GOOGLE
+DOMAIN-SUFFIX,codespot.com,GOOGLE
+DOMAIN-SUFFIX,doubleclick.com,GOOGLE
+DOMAIN-SUFFIX,doubleclick.net,GOOGLE
+DOMAIN-SUFFIX,feedburner.com,GOOGLE
+DOMAIN-SUFFIX,ggpht.com,GOOGLE
+DOMAIN-SUFFIX,gmail.com,GOOGLE
+DOMAIN-SUFFIX,gmodules.com,GOOGLE
+DOMAIN-SUFFIX,gstatic.com,GOOGLE
+DOMAIN-SUFFIX,keyhole.com,GOOGLE
+DOMAIN-SUFFIX,like.com,GOOGLE
+DOMAIN-SUFFIX,localhost.com,GOOGLE
+DOMAIN-SUFFIX,madewithcode.com,GOOGLE
+DOMAIN-SUFFIX,pagespeedmobilizer.com,GOOGLE
+DOMAIN-SUFFIX,panoramio.com,GOOGLE
+DOMAIN-SUFFIX,picasa.com,GOOGLE
+DOMAIN-SUFFIX,sketchup.com,GOOGLE
+DOMAIN-SUFFIX,urchin.com,GOOGLE
+DOMAIN-SUFFIX,waze.com,GOOGLE
+DOMAIN-SUFFIX,whatbrowser.org,GOOGLE
+DOMAIN-SUFFIX,youtu.be,GOOGLE
+DOMAIN-SUFFIX,yt.be,GOOGLE
+DOMAIN-SUFFIX,ytimg.com,GOOGLE
+DOMAIN-SUFFIX,g.cn,GOOGLE
+DOMAIN-SUFFIX,g.co,GOOGLE
+DOMAIN-SUFFIX,g.page,GOOGLE
+DOMAIN-SUFFIX,goo.gl,GOOGLE
+DOMAIN-SUFFIX,goo.gle,GOOGLE
+DOMAIN-SUFFIX,cloud.goog,GOOGLE
+DOMAIN-SUFFIX,domain.goog,GOOGLE
+DOMAIN-SUFFIX,nic.goog,GOOGLE
+DOMAIN-SUFFIX,pki.goog,GOOGLE
+DOMAIN-SUFFIX,search.goog,GOOGLE
+DOMAIN-SUFFIX,ssl.goog,GOOGLE
+DOMAIN-SUFFIX,translate.goog,GOOGLE
+DOMAIN-SUFFIX,telephony.goog,GOOGLE
+DOMAIN-SUFFIX,usercontent.goog,GOOGLE
+DOMAIN-KEYWORD,blogspot,GOOGLE
+DOMAIN-KEYWORD,google,GOOGLE
+DOMAIN-KEYWORD,youtube,GOOGLE
+
+# Microsoft
+# https://docs.microsoft.com/en-us/office365/enterprise/urls-and-ip-address-ranges
+
+DOMAIN-SUFFIX,1drv.com,MICROSOFT
+DOMAIN-SUFFIX,aadrm.com,MICROSOFT
+DOMAIN-SUFFIX,acompli.com,MICROSOFT
+DOMAIN-SUFFIX,acompli.net,MICROSOFT
+DOMAIN-SUFFIX,aka.ms,MICROSOFT
+DOMAIN-SUFFIX,appcenter.ms,MICROSOFT
+DOMAIN-SUFFIX,aspnetcdn.com,MICROSOFT
+DOMAIN-SUFFIX,assets-yammer.com,MICROSOFT
+DOMAIN-SUFFIX,azure.com,MICROSOFT
+DOMAIN-SUFFIX,azure.net,MICROSOFT
+DOMAIN-SUFFIX,azureedge.net,MICROSOFT
+DOMAIN-SUFFIX,azurerms.com,MICROSOFT
+DOMAIN-SUFFIX,bing.com,MICROSOFT
+DOMAIN-SUFFIX,bing.net,MICROSOFT
+DOMAIN-SUFFIX,bingapis.com,MICROSOFT
+DOMAIN-SUFFIX,cloudapp.net,MICROSOFT
+DOMAIN-SUFFIX,cloudappsecurity.com,MICROSOFT
+DOMAIN-SUFFIX,gfx.ms,MICROSOFT
+DOMAIN-SUFFIX,hotmail.com,MICROSOFT
+DOMAIN-SUFFIX,kollective.app,MICROSOFT
+DOMAIN-SUFFIX,live.com,MICROSOFT
+DOMAIN-SUFFIX,live.net,MICROSOFT
+DOMAIN-SUFFIX,lync.com,MICROSOFT
+DOMAIN-SUFFIX,msappproxy.net,MICROSOFT
+DOMAIN-SUFFIX,msauth.net,MICROSOFT
+DOMAIN-SUFFIX,msauthimages.net,MICROSOFT
+DOMAIN-SUFFIX,msecnd.net,MICROSOFT
+DOMAIN-SUFFIX,msedge.net,MICROSOFT
+DOMAIN-SUFFIX,msft.net,MICROSOFT
+DOMAIN-SUFFIX,msftauth.net,MICROSOFT
+DOMAIN-SUFFIX,msftauthimages.net,MICROSOFT
+DOMAIN-SUFFIX,msftidentity.com,MICROSOFT
+DOMAIN-SUFFIX,msidentity.com,MICROSOFT
+DOMAIN-SUFFIX,msn.com,MICROSOFT
+DOMAIN-SUFFIX,msocdn.com,MICROSOFT
+DOMAIN-SUFFIX,msocsp.com,MICROSOFT
+DOMAIN-SUFFIX,mstea.ms,MICROSOFT
+DOMAIN-SUFFIX,o365weve.com,MICROSOFT
+DOMAIN-SUFFIX,oaspapps.com,MICROSOFT
+DOMAIN-SUFFIX,office.com,MICROSOFT
+DOMAIN-SUFFIX,office.net,MICROSOFT
+DOMAIN-SUFFIX,office365.com,MICROSOFT
+DOMAIN-SUFFIX,officeppe.net,MICROSOFT
+DOMAIN-SUFFIX,omniroot.com,MICROSOFT
+DOMAIN-SUFFIX,onedrive.com,MICROSOFT
+DOMAIN-SUFFIX,onenote.com,MICROSOFT
+DOMAIN-SUFFIX,onenote.net,MICROSOFT
+DOMAIN-SUFFIX,onestore.ms,MICROSOFT
+DOMAIN-SUFFIX,outlook.com,MICROSOFT
+DOMAIN-SUFFIX,outlookmobile.com,MICROSOFT
+DOMAIN-SUFFIX,phonefactor.net,MICROSOFT
+DOMAIN-SUFFIX,public-trust.com,MICROSOFT
+DOMAIN-SUFFIX,sfbassets.com,MICROSOFT
+DOMAIN-SUFFIX,sfx.ms,MICROSOFT
+DOMAIN-SUFFIX,sharepoint.com,MICROSOFT
+DOMAIN-SUFFIX,sharepointonline.com,MICROSOFT
+DOMAIN-SUFFIX,skype.com,MICROSOFT
+DOMAIN-SUFFIX,skypeassets.com,MICROSOFT
+DOMAIN-SUFFIX,skypeforbusiness.com,MICROSOFT
+DOMAIN-SUFFIX,staffhub.ms,MICROSOFT
+DOMAIN-SUFFIX,svc.ms,MICROSOFT
+DOMAIN-SUFFIX,sway-cdn.com,MICROSOFT
+DOMAIN-SUFFIX,sway-extensions.com,MICROSOFT
+DOMAIN-SUFFIX,sway.com,MICROSOFT
+DOMAIN-SUFFIX,trafficmanager.net,MICROSOFT
+DOMAIN-SUFFIX,uservoice.com,MICROSOFT
+DOMAIN-SUFFIX,virtualearth.net,MICROSOFT
+DOMAIN-SUFFIX,visualstudio.com,MICROSOFT
+DOMAIN-SUFFIX,windows-ppe.net,MICROSOFT
+DOMAIN-SUFFIX,windows.com,MICROSOFT
+DOMAIN-SUFFIX,windows.net,MICROSOFT
+DOMAIN-SUFFIX,windowsazure.com,MICROSOFT
+DOMAIN-SUFFIX,windowsupdate.com,MICROSOFT
+DOMAIN-SUFFIX,wunderlist.com,MICROSOFT
+DOMAIN-SUFFIX,yammer.com,MICROSOFT
+DOMAIN-SUFFIX,yammerusercontent.com,MICROSOFT
+DOMAIN-KEYWORD,microsoft,MICROSOFT
+
+# Telegram
+# > AS62041
+IP-CIDR,91.108.4.0/22,TELEGRAM
+IP-CIDR,91.108.8.0/22,TELEGRAM
+IP-CIDR,91.108.56.0/22,TELEGRAM
+IP-CIDR,95.161.64.0/20,TELEGRAM
+IP-CIDR,149.154.160.0/22,TELEGRAM
+IP-CIDR,149.154.160.0/23,TELEGRAM
+IP-CIDR,149.154.162.0/23,TELEGRAM
+IP-CIDR,149.154.164.0/22,TELEGRAM
+IP-CIDR,149.154.164.0/23,TELEGRAM
+IP-CIDR,149.154.166.0/23,TELEGRAM
+IP6-CIDR,2001:67C:4E8::/48,TELEGRAM
+# > AS62014
+IP-CIDR,91.108.16.0/22,TELEGRAM
+IP-CIDR,91.108.56.0/23,TELEGRAM
+IP-CIDR,149.154.168.0/22,TELEGRAM
+IP6-CIDR,2001:B28:F23F::/48,TELEGRAM
+# > AS59930
+IP-CIDR,91.108.12.0/22,TELEGRAM
+IP-CIDR,149.154.172.0/22,TELEGRAM
+IP6-CIDR,2001:B28:F23D::/48,TELEGRAM
+# > AS44907
+IP-CIDR,91.108.20.0/22,TELEGRAM
+IP-CIDR,91.108.20.0/23,TELEGRAM
+IP6-CIDR,2001:B28:F23C::/48,TELEGRAM
+# > AS211157
+IP-CIDR,91.105.192.0/23,TELEGRAM
+IP-CIDR,185.76.151.0/24,TELEGRAM
+IP6-CIDR,2A0A:F280:203::/48,TELEGRAM
+# > 其他
+IP-CIDR,109.239.140.0/24,TELEGRAM
+IP6-CIDR,2A0E:97C1:E7::/48,TELEGRAM
+IP6-CIDR,2A0A:F280::/29,TELEGRAM
+
+# yahoo
+DOMAIN-SUFFIX,techcrunch.com,YAHOO
+DOMAIN-SUFFIX,yahoo.co.jp,YAHOO
+DOMAIN-SUFFIX,yahoo.com,YAHOO
+DOMAIN-SUFFIX,yahoo.com.hk,YAHOO
+DOMAIN-SUFFIX,yahoo.com.tw,YAHOO
+
 
 # AIA
 DOMAIN-SUFFIX,aia.com,AIA
 DOMAIN-SUFFIX,aia.com.hk,AIA
 DOMAIN-SUFFIX,aia-pt.com.hk,AIA
-
 DOMAIN-SUFFIX,aiacdnprod.4d.com.hk,AIA
 DOMAIN-SUFFIX,aiaconnect.b2clogin.com,AIA
 DOMAIN-SUFFIX,aiagroup.data.adobedc.net,AIA
@@ -193,137 +317,53 @@ DOMAIN-SUFFIX,nike.com,NIKE
 DOMAIN-SUFFIX,nikecdn.com,NIKE
 
 # PayPal
-USER-AGENT,PayPal*,PayPal
-DOMAIN-SUFFIX,paypal.com,PayPal
-DOMAIN-SUFFIX,paypal.me,PayPal
-DOMAIN-SUFFIX,paypal-mktg.com,PayPal
-DOMAIN-SUFFIX,paypalobjects.com,PayPal
+USER-AGENT,PayPal*,PAYPAL
+DOMAIN-SUFFIX,paypal.com,PAYPAL
+DOMAIN-SUFFIX,paypal.me,PAYPAL
+DOMAIN-SUFFIX,paypal-mktg.com,PAYPAL
+DOMAIN-SUFFIX,paypalobjects.com,PAYPAL
 
 # Speed Test
-USER-AGENT,SpeedTest*,Speedtest
-DOMAIN-KEYWORD,speedtest,Speedtest
-
-# Telegram
-# > AS62041
-IP-CIDR,91.108.4.0/22,Telegram
-IP-CIDR,91.108.8.0/22,Telegram
-IP-CIDR,91.108.56.0/22,Telegram
-IP-CIDR,95.161.64.0/20,Telegram
-IP-CIDR,149.154.160.0/22,Telegram
-IP-CIDR,149.154.160.0/23,Telegram
-IP-CIDR,149.154.162.0/23,Telegram
-IP-CIDR,149.154.164.0/22,Telegram
-IP-CIDR,149.154.164.0/23,Telegram
-IP-CIDR,149.154.166.0/23,Telegram
-IP6-CIDR,2001:67c:4e8::/48,Telegram
-
-# > AS62014
-IP-CIDR,91.108.16.0/22,Telegram
-IP-CIDR,91.108.56.0/23,Telegram
-IP-CIDR,149.154.168.0/22,Telegram
-IP6-CIDR,2001:b28:f23f::/48,Telegram
-
-# > AS59930
-IP-CIDR,91.108.12.0/22,Telegram
-IP-CIDR,149.154.172.0/22,Telegram
-IP6-CIDR,2001:b28:f23d::/48,Telegram
-
-# > AS44907
-IP-CIDR,91.108.20.0/22,Telegram
-IP-CIDR,91.108.20.0/23,Telegram
-IP6-CIDR,2001:b28:f23c::/48,Telegram
-
-# > AS211157
-IP-CIDR,91.105.192.0/23,Telegram
-IP-CIDR,185.76.151.0/24,Telegram
-IP6-CIDR,2a0a:f280:203::/48,Telegram
-
-# > 其他
-IP-CIDR,109.239.140.0/24,Telegram
-IP6-CIDR,2a0e:97c1:e7::/48,Telegram
-IP6-CIDR,2a0a:f280::/29,Telegram
+USER-AGENT,SpeedTest*,SPEEDTEST
+DOMAIN-KEYWORD,speedtest,SPEEDTEST
 
 # 小红书
-DOMAIN-SUFFIX,xhscdn.com,xhs
-DOMAIN-SUFFIX,xhscdn.net,xhs
-DOMAIN-SUFFIX,xiaohongshu.com,xhs
-
-# yahoo
-DOMAIN-SUFFIX,techcrunch.com,Yahoo
-DOMAIN-SUFFIX,yahoo.co.jp,Yahoo
-DOMAIN-SUFFIX,yahoo.com,Yahoo
-DOMAIN-SUFFIX,yahoo.com.hk,Yahoo
-DOMAIN-SUFFIX,yahoo.com.tw,Yahoo
-
-
-# HK银行证券
-DOMAIN-SUFFIX,futuhk.com,HKproxy
-DOMAIN-SUFFIX,hashkey.com,HKproxy
-DOMAIN-SUFFIX,hashkey.io,HKproxy
-DOMAIN-SUFFIX,webull.hk,HKproxy
-DOMAIN-SUFFIX,wise.com,HKproxy
-DOMAIN-SUFFIX,zhangle.com,HKproxy
-
-DOMAIN-SUFFIX,portfoliox.io,HKproxy
-
-DOMAIN-SUFFIX,primecredit.com,HKproxy
-DOMAIN-SUFFIX,wewacard.com,HKproxy
-
-# HK
-DOMAIN-SUFFIX,0xv9.com,HKproxy
-DOMAIN-SUFFIX,28hse.com,HKproxy
-DOMAIN-SUFFIX,datasimstore.com,HKproxy
-DOMAIN-SUFFIX,edigest.hk,HKproxy
-DOMAIN-SUFFIX,eprice.com.hk,HKproxy
-DOMAIN-SUFFIX,evus.gov,HKproxy
-DOMAIN-SUFFIX,flyformiles.hk,HKproxy
-DOMAIN-SUFFIX,globalsim.hk,HKproxy
-DOMAIN-SUFFIX,hongkongcard.com,HKproxy
-DOMAIN-SUFFIX,hknotebook-home.moss.com.hk,HKproxy
-DOMAIN-SUFFIX,hongkongwatch.org,HKproxy
-DOMAIN-SUFFIX,lih.kg,HKproxy
-DOMAIN-SUFFIX,midland.com.hk,HKproxy
-DOMAIN-SUFFIX,myguide.hk,HKproxy
-DOMAIN-SUFFIX,simworld.net,HKproxy
-DOMAIN-SUFFIX,techritual.com,HKproxy
-DOMAIN-SUFFIX,thinkhk.com,HKproxy
-DOMAIN-SUFFIX,ulifestyle.com.hk,HKproxy
-DOMAIN-SUFFIX,unwire.hk,HKproxy
-
-//DOMAIN-SUFFIX,gov.hk,HKproxy
-
-# 其他国家
-DOMAIN-SUFFIX,gov.tw,TW
+DOMAIN-SUFFIX,xhscdn.com,XHS
+DOMAIN-SUFFIX,xhscdn.net,XHS
+DOMAIN-SUFFIX,xiaohongshu.com,XHS
 
 # code
 DOMAIN-SUFFIX,gitbook.com,GFW
 DOMAIN-SUFFIX,gitbook.io,GFW
-DOMAIN-SUFFIX,githubmemory.com,GFW 
+DOMAIN-SUFFIX,githubmemory.com,GFW
 
 # news
 DOMAIN-SUFFIX,64memo.com,GFW
 DOMAIN-SUFFIX,dawanews.com,GFW
-
 DOMAIN-SUFFIX,businessinsider.in,GFW
-DOMAIN-SUFFIX,ft.com,GFW 
+DOMAIN-SUFFIX,ft.com,GFW
 DOMAIN-SUFFIX,thenationalpulse.com,GFW
 
 # 视频图片
-DOMAIN-SUFFIX,butanediol.me,GFW 
-DOMAIN-SUFFIX,imgur.io,GFW 
+DOMAIN-SUFFIX,butanediol.me,GFW
+DOMAIN-SUFFIX,imgur.io,GFW
 DOMAIN-SUFFIX,sinatra.ishowsapp.com,GFW
+
+# 小说
+DOMAIN-SUFFIX,xsbiquge.la,GFW
 
 # 实用工具类网站
 DOMAIN,ilovexjp.pages.dev,GFW
 DOMAIN,privacy.aiuys.com,GFW
 DOMAIN,www.businessgo.hsbc.com,GFW
-DOMAIN-SUFFIX,airpano.org.cn,GFW 
+DOMAIN-SUFFIX,airpano.org.cn,GFW
 DOMAIN-SUFFIX,alohabrowser.com,GFW
-DOMAIN-SUFFIX,annas-archive.org,GFW 
+DOMAIN-SUFFIX,annas-archive.org,GFW
 DOMAIN-SUFFIX,basicappleguy.com,GFW
 DOMAIN-SUFFIX,braze.eu,GFW
-DOMAIN-SUFFIX,fakenamegenerator.com,GFW 
-DOMAIN-SUFFIX,fotor.com,GFW 
+DOMAIN-SUFFIX,ddgksf2013.top,GFW
+DOMAIN-SUFFIX,fakenamegenerator.com,GFW
+DOMAIN-SUFFIX,fotor.com,GFW
 DOMAIN-SUFFIX,freeonlinephone.org,GFW
 DOMAIN-SUFFIX,gamma.app,GFW
 DOMAIN-SUFFIX,geacron.com,GFW
@@ -331,59 +371,65 @@ DOMAIN-SUFFIX,greasyfork.org,GFW
 DOMAIN-SUFFIX,haodoo.net,GFW
 DOMAIN-SUFFIX,he.net,GFW
 DOMAIN-SUFFIX,ixue.io,GFW
-DOMAIN-SUFFIX,libgen.li,GFW 
-DOMAIN-SUFFIX,linktr.ee,GFW 
+DOMAIN-SUFFIX,libgen.li,GFW
+DOMAIN-SUFFIX,linktr.ee,GFW
+DOMAIN-SUFFIX,linux.do,GFW
+DOMAIN-SUFFIX,meta.me,GFW
 DOMAIN-SUFFIX,newsify.co,GFW
 DOMAIN-SUFFIX,nodeseek.com,GFW
 DOMAIN-SUFFIX,routinehub.co,GFW
 DOMAIN-SUFFIX,scribdassets.com,GFW
 DOMAIN-SUFFIX,singlelogin.re,GFW
+DOMAIN-SUFFIX,skillsdirectory.com,GFW
 DOMAIN-SUFFIX,ssavr.com,GFW
+DOMAIN-SUFFIX,tgstat.com,GFW
 DOMAIN-SUFFIX,translatetheweb.com,GFW
 DOMAIN-SUFFIX,ttsmaker.com,GFW
 DOMAIN-SUFFIX,weebly.com,GFW
-DOMAIN-SUFFIX,yopmail.com,GFW 
-DOMAIN-SUFFIX,youtube4kdownloader.com,GFW 
+DOMAIN-SUFFIX,yfamilys.com,GFW
+DOMAIN-SUFFIX,yopmail.com,GFW
+DOMAIN-SUFFIX,youtube4kdownloader.com,GFW
 
 # personal website
-DOMAIN-SUFFIX,huangjiwei.com,GFW 
+DOMAIN-SUFFIX,huangjiwei.com,GFW
 DOMAIN-SUFFIX,shuzijumin.com,GFW
 DOMAIN-SUFFIX,shuziyimin.org,GFW
-DOMAIN-SUFFIX,springwood.me,GFW 
+DOMAIN-SUFFIX,springwood.me,GFW
 DOMAIN-SUFFIX,tingtalk.me,GFW
 DOMAIN-SUFFIX,wangwanglaifu.com,GFW
 
 # 141-161
 #選擇
-DOMAIN-SUFFIX,141-161.com,GFW 
-DOMAIN-SUFFIX,141-hk.com, GFW
+DOMAIN-SUFFIX,141-161.com,GFW
+DOMAIN-SUFFIX,141-hk.com,GFW
 #141
-DOMAIN-SUFFIX,141go161.com,GFW 
-DOMAIN-SUFFIX,141love.net,GFW 
+DOMAIN-SUFFIX,141go161.com,GFW
+DOMAIN-SUFFIX,141love.net,GFW
 DOMAIN-SUFFIX,zh141.net,GFW
-DOMAIN-SUFFIX,141hongkong.com,GFW 
+DOMAIN-SUFFIX,141hongkong.com,GFW
 #161
-DOMAIN-SUFFIX,141club.com,GFW 
-
+DOMAIN-SUFFIX,141club.com,GFW
 # 161sex
-DOMAIN-SUFFIX,161-141.com,GFW 
-DOMAIN-SUFFIX,161sex.com,GFW 
+DOMAIN-SUFFIX,161-141.com,GFW
+DOMAIN-SUFFIX,161sex.com,GFW
 
 
 # porn
 DOMAIN-KEYWORD,91p,GFW
+DOMAIN-SUFFIX,91md.me,GFW
 DOMAIN-SUFFIX,killcovid2021.com,GFW
-
 DOMAIN-SUFFIX,7000.me,GFW
-
-DOMAIN-SUFFIX,51cg.fun,GFW
+DOMAIN-SUFFIX,cg51.com,GFW
 DOMAIN-SUFFIX,fengloua.com,GFW
 DOMAIN-SUFFIX,haijiao.com,GFW
 DOMAIN-SUFFIX,heiliao88.com,GFW
+DOMAIN-SUFFIX,hentaipei.com,GFW
+DOMAIN-SUFFIX,hsck.la,GFW
 DOMAIN-SUFFIX,iavnight.com,GFW
-DOMAIN-SUFFIX,onlyfans.com,GFW 
-
-DOMAIN-SUFFIX,sex-positions.online,GFW 
+DOMAIN-SUFFIX,onlyfans.com,GFW
+DOMAIN-SUFFIX,sex-positions.online,GFW
+DOMAIN-SUFFIX,supjav.com,GFW
 DOMAIN-SUFFIX,xsnvshen.co,GFW
 DOMAIN-SUFFIX,xsnvshen.com,GFW
 DOMAIN-SUFFIX,xsnvshen.net,GFW
+DOMAIN-SUFFIX,yazhouse8.com,GFW
