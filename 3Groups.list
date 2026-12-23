@@ -4,6 +4,9 @@ DOMAIN,images-cn.ssl-images-amazon.com,DIRECT
 DOMAIN-SUFFIX,dash.pqjc.site,GFW
 DOMAIN-SUFFIX,liangxin.xyz,GFW
 DOMAIN-SUFFIX,xn--9kqz23b19z.com,GFW
+DOMAIN-SUFFIX,7777699.xyz,GFW
+
+# 台湾
 DOMAIN-SUFFIX,gov.tw,台湾节点
 DOMAIN-SUFFIX,rich01.com,台湾节点
 
@@ -362,6 +365,7 @@ DOMAIN-SUFFIX,annas-archive.org,GFW
 DOMAIN-SUFFIX,basicappleguy.com,GFW
 DOMAIN-SUFFIX,braze.eu,GFW
 DOMAIN-SUFFIX,ddgksf2013.top,GFW
+DOMAIN-SUFFIX,fakedetail.com,GFW
 DOMAIN-SUFFIX,fakenamegenerator.com,GFW
 DOMAIN-SUFFIX,fotor.com,GFW
 DOMAIN-SUFFIX,freeonlinephone.org,GFW
@@ -379,6 +383,7 @@ DOMAIN-SUFFIX,newsify.co,GFW
 DOMAIN-SUFFIX,nodeseek.com,GFW
 DOMAIN-SUFFIX,routinehub.co,GFW
 DOMAIN-SUFFIX,scribdassets.com,GFW
+DOMAIN-SUFFIX,sidestore.io,GFW
 DOMAIN-SUFFIX,singlelogin.re,GFW
 DOMAIN-SUFFIX,skillsdirectory.com,GFW
 DOMAIN-SUFFIX,ssavr.com,GFW
@@ -426,6 +431,7 @@ DOMAIN-SUFFIX,heiliao88.com,GFW
 DOMAIN-SUFFIX,hentaipei.com,GFW
 DOMAIN-SUFFIX,hsck.la,GFW
 DOMAIN-SUFFIX,iavnight.com,GFW
+DOMAIN-SUFFIX,koreanpornmovie.com,GFW
 DOMAIN-SUFFIX,onlyfans.com,GFW
 DOMAIN-SUFFIX,sex-positions.online,GFW
 DOMAIN-SUFFIX,supjav.com,GFW
